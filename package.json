@@ -1,0 +1,33 @@
+{
+  "name": "ctx-fold",
+  "version": "0.9.0",
+  "description": "Shared local second brain CLI for basic and frontier AI models: versioned context reading, compact C-fixed folding, byte-exact restoration, safe memory recording, and Windows Google AI Studio HTTP transport.",
+  "type": "module",
+  "bin": {
+    "ctx-fold": "./bin/ctx-fold.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "templat/",
+    "transport/src/",
+    "transport/native/W1ObserverNative.cs",
+    "README.md",
+    "PANDUAN-PENGGUNAAN.md",
+    "CLI.md",
+    "PROTOKOL.md",
+    "ENHANCEMENTS.md"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "test:c-fixed": "node --test tools/c-fixed.test.mjs",
+    "build:win-native": "C:\\Windows\\Microsoft.NET\\Framework64\\v4.0.30319\\csc.exe /nologo /platform:x64 /optimize+ /out:transport\\native\\W1ObserverNative.exe transport\\native\\W1ObserverNative.cs",
+    "test:transport": "node --unhandled-rejections=strict transport/test/run-all.mjs",
+    "smoke:stage-d": "node --unhandled-rejections=strict transport/src/stage-d-smoke.mjs"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}

@@ -1,0 +1,11 @@
+node_modules/
+*.exe
+*.dll
+*.pdb
+*.log
+*.tmp
+.env
+.env.*
+.DS_Store
+Thumbs.db
+.ctx-fold/write.lock
